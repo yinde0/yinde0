@@ -52,27 +52,18 @@ Product-description generation with configurable tone and product features using
 </td>
 <td width="50%" valign="top">
 
-[![Made With ML · starter repository](assets/madewithml-v2.svg)](https://github.com/yinde0/Made-With-ML)
-
-A starter repository for Made With ML. Currently contains an introductory README; implementation details are not yet documented.
-
-**Starter repository**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-[![Archive Image Collector · data collection](assets/secdata-v2.svg)](https://github.com/yinde0/sec_data)
+[![Archive Image Collector · data collection](assets/secdata-v3.svg)](https://github.com/yinde0/sec_data)
 
 A Python script that browses archive search results, collects image URLs, and downloads images with duplicate tracking and filename handling.
 
 **Python · Selenium · Requests · Data collection**
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-[![Synapse Studio · creative AI](assets/synapse-v2.svg)](https://github.com/yinde0/Synapse-Studio)
+<a href="https://github.com/yinde0/Synapse-Studio"><img src="assets/synapse-v3.svg" alt="Synapse Studio · creative AI" width="560"></a>
 
 An interactive browser experiment that turns speech into animated text and uses body pose detection to make words follow the user’s wrist.
 
