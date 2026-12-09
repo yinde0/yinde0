@@ -1,43 +1,90 @@
-# Hi, I'm Saad Salami
+![Saad Salami — Intelligence, put into practice. AI systems, retrieval, and computer vision.](assets/banner.svg)
 
-### AI systems · Retrieval · Computer vision
+<p align="center">
+<a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
+<a href="#engineering-focus">Engineering focus</a> &nbsp; / &nbsp;
+<a href="#toolkit">Toolkit</a> &nbsp; / &nbsp;
+<a href="https://github.com/yinde0?tab=repositories">All repositories ↗</a>
+</p>
 
-I build AI applications that connect language, data, and real-world workflows. My projects span agent-based flight monitoring, retrieval-augmented support, computer vision, and interactive browser experiences.
+<br>
 
-[Explore my repositories](https://github.com/yinde0?tab=repositories)
+I’m **Saad Salami**. I build AI applications that connect language, data, and real-world workflows—from agent-based flight monitoring and knowledge-grounded support to computer vision and creative coding.
 
-## Selected projects
+My work explores a practical question: **how do we turn model capabilities into useful, testable systems?**
 
-### [Flight Disruption System](https://github.com/yinde0/flight-multi-agent)
-A system for parsing PDF itineraries, monitoring flight changes, and evaluating disruptions before triggering notifications. Includes agent communication, MCP tools, deterministic scenario replay, and a Streamlit traveler interface.
+<br>
 
-**Built with:** Python · CrewAI · MCP · Docker · Streamlit
+## Selected work
 
-### [Customer Support RAG](https://github.com/yinde0/customer-support-rag)
-A grounded SaaS support assistant using the WixQA knowledge base, with project documentation covering experimentation, evaluation, observability, and deployment.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Focus:** Retrieval-augmented generation · Knowledge-grounded answers · Evaluation
+[![Flight Disruption System — agent systems](assets/flight.svg)](https://github.com/yinde0/flight-multi-agent)
 
-### [DrugQA](https://github.com/yinde0/DrugQA)
-Drug information retrieval through a Python REST API. The project explores transformer-based semantic retrieval, data preprocessing, and serving results with FastAPI.
+Parse PDF itineraries, monitor flight changes, and evaluate disruptions before triggering notifications. Includes deterministic replay and a traveler interface.
 
-**Built with:** Python · FastAPI · Transformers · Jupyter
+**Python · CrewAI · MCP · Docker · Streamlit**
 
-### [Synapse Studio](https://github.com/yinde0/Synapse-Studio)
-An interactive browser experiment that turns speech into animated text and uses body pose detection to make the words follow the user's wrist.
+</td>
+<td width="50%" valign="top">
 
-**Built with:** JavaScript · p5.js · ml5.js · p5.speech.js
+[![Customer Support RAG — retrieval](assets/support.svg)](https://github.com/yinde0/customer-support-rag)
 
-### Computer vision notebooks
-Experiments with [image segmentation](https://github.com/yinde0/Image-Segmentation) and [image recognition](https://github.com/yinde0/Image-Recognition).
+A grounded SaaS support assistant using the WixQA knowledge base, with documentation for experimentation, evaluation, observability, and deployment.
 
-## Areas I explore
+**Python · RAG · Knowledge retrieval · Evaluation**
 
-- **AI systems:** connecting agents and tools with explicit contracts and evaluation.
-- **Language and retrieval:** connecting natural-language queries to useful information.
-- **Computer vision:** learning from images and body movement.
-- **Interactive experiences:** bringing machine learning into the browser.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Tools in these projects
+[![DrugQA — semantic search](assets/drugqa.svg)](https://github.com/yinde0/DrugQA)
 
-Python · JavaScript · FastAPI · CrewAI · MCP · Docker · Streamlit · Jupyter Notebook · Transformers · p5.js · ml5.js
+A drug information retrieval API exploring transformer-based semantic matching, preprocessing, and serving results through FastAPI.
+
+**Python · FastAPI · Transformers · Jupyter**
+
+</td>
+<td width="50%" valign="top">
+
+[![Synapse Studio — creative AI](assets/synapse.svg)](https://github.com/yinde0/Synapse-Studio)
+
+An interactive browser experiment that turns speech into animated text and uses body pose detection to make words follow the user’s wrist.
+
+**JavaScript · p5.js · ml5.js · Speech recognition**
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## Engineering focus
+
+| Area | What I explore |
+| :--- | :--- |
+| **Agent systems** | Tool integration, explicit contracts, stateful workflows, and deterministic evaluation. |
+| **Language & retrieval** | Grounding answers in knowledge bases and connecting queries to relevant information. |
+| **Computer vision** | [Image segmentation](https://github.com/yinde0/Image-Segmentation), [image recognition](https://github.com/yinde0/Image-Recognition), and movement-driven experiences. |
+| **Applied AI** | Bringing models into APIs and interactive applications people can use. |
+
+<br>
+
+## Toolkit
+
+**Languages** &nbsp; Python · JavaScript  
+**AI & retrieval** &nbsp; Transformers · CrewAI · MCP · RAG  
+**Applications** &nbsp; FastAPI · Streamlit · Docker  
+**Exploration & interaction** &nbsp; Jupyter · p5.js · ml5.js
+
+<br>
+
+---
+
+<p align="center">
+<strong>Explore the work. Read the code. Follow the experiments.</strong><br>
+<a href="https://github.com/yinde0?tab=repositories">Browse all repositories ↗</a>
+</p>
