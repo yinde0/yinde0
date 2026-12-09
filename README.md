@@ -61,21 +61,28 @@ A Python script that browses archive search results, collects image URLs, and do
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/yinde0/Synapse-Studio"><img src="assets/synapse-v3.svg" alt="Synapse Studio · creative AI" width="560"></a>
+[![Synapse Studio · creative AI](assets/synapse-v3.svg)](https://github.com/yinde0/Synapse-Studio)
 
 An interactive browser experiment that turns speech into animated text and uses body pose detection to make words follow the user’s wrist.
 
 **JavaScript · p5.js · ml5.js · Speech recognition**
 
 </td>
+<td width="50%" valign="top">
+
+[![DrugQA · semantic search](assets/drugqa-v3.svg)](https://github.com/yinde0/DrugQA)
+
+A drug information retrieval API exploring transformer-based semantic matching, preprocessing, and serving results through FastAPI.
+
+**Python · FastAPI · Transformers · Jupyter**
+
+</td>
 </tr>
 </table>
 
 <br>
-
-Earlier work: [DrugQA](https://github.com/yinde0/DrugQA), a transformer-based drug information retrieval API built with FastAPI.
 
 ## Engineering focus
 
